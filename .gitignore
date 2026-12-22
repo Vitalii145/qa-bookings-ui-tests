@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+.idea/
+test-results/
+playwright-report/
+playwright/.auth/
+_backup/
